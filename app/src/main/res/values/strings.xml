@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">LockGuard</string>
+    <string name="enable_admin">تفعيل مراقبة قفل الشاشة</string>
+    <string name="request_camera">منح صلاحية الكاميرا</string>
+    <string name="test_capture">تجربة التقاط صورة</string>
+    <string name="status_ready">الحالة: جاهز للمراقبة</string>
+    <string name="admin_desc">مراقبة محاولات فك القفل الفاشلة لالتقاط صورة تلقائياً.</string>
+</resources>
